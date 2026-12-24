@@ -1,0 +1,350 @@
+{
+  "generated_at": "2026-12-24T07:30:37.259546+00:00",
+  "frequency": "daily",
+  "frequency_label": "Quotidien",
+  "summary": [
+    "Tendance des indices : haussière avec un niveau de confiance moyen.",
+    "8 indicateur(s) vérifié(s) sur 8.",
+    "Rendement à 10 ans : 5.02 % le 2026-12-22.",
+    "Calendrier : 4 événement(s) à confirmer.",
+    "ETF : liste de surveillance ; frais et liquidité restent non vérifiés."
+  ],
+  "trend": {
+    "label": "Haussière",
+    "confidence": "moyen",
+    "reasons": [
+      "S&P 500 : +0.82 % depuis la précédente observation.",
+      "Nasdaq Composite : +1.14 % depuis la précédente observation."
+    ]
+  },
+  "calendar": {
+    "sources": [
+      {
+        "name": "Calendrier FOMC",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+      },
+      {
+        "name": "Calendrier des réunions de la BCE",
+        "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+      },
+      {
+        "name": "Calendrier des publications BLS",
+        "url": "https://www.bls.gov/schedule/news_release/bls.htm"
+      },
+      {
+        "name": "Jours fériés et horaires NYSE",
+        "url": "https://www.nyse.com/markets/hours-calendars"
+      }
+    ],
+    "events": [
+      {
+        "name": "Réunion du FOMC",
+        "date": null,
+        "time_zone": null,
+        "impact": "Taux directeurs et volatilité des marchés.",
+        "status": "À confirmer",
+        "source_name": "Calendrier FOMC",
+        "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+      },
+      {
+        "name": "Publication du CPI américain",
+        "date": null,
+        "time_zone": null,
+        "impact": "Inflation, taux et anticipations de politique monétaire.",
+        "status": "À confirmer",
+        "source_name": "Calendrier des publications BLS",
+        "source_url": "https://www.bls.gov/schedule/news_release/bls.htm"
+      },
+      {
+        "name": "Réunion de la BCE",
+        "date": null,
+        "time_zone": null,
+        "impact": "Taux de la zone euro et marchés européens.",
+        "status": "À confirmer",
+        "source_name": "Calendrier des réunions de la BCE",
+        "source_url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+      },
+      {
+        "name": "Saison des résultats d’entreprises",
+        "date": null,
+        "time_zone": null,
+        "impact": "Volatilité sectorielle et performance des indices.",
+        "status": "À confirmer",
+        "source_name": "Filings SEC EDGAR",
+        "source_url": "https://www.sec.gov/edgar/search/"
+      }
+    ]
+  },
+  "indicators": [
+    {
+      "id": "SP500",
+      "label": "S&P 500",
+      "date": "2026-12-23",
+      "value": 7378.44,
+      "value_unit": "",
+      "previous_value": 7318.07,
+      "change": 0.8249442817573471,
+      "change_unit": "%",
+      "change_text": "+0.82 %",
+      "status": "Vérifié",
+      "source": {
+        "name": "FRED",
+        "url": "https://fred.stlouisfed.org/series/SP500"
+      }
+    },
+    {
+      "id": "NASDAQCOM",
+      "label": "Nasdaq Composite",
+      "date": "2026-12-23",
+      "value": 25028.96,
+      "value_unit": "",
+      "previous_value": 24745.98,
+      "change": 1.1435392738537715,
+      "change_unit": "%",
+      "change_text": "+1.14 %",
+      "status": "Vérifié",
+      "source": {
+        "name": "FRED",
+        "url": "https://fred.stlouisfed.org/series/NASDAQCOM"
+      }
+    },
+    {
+      "id": "DGS2",
+      "label": "Rendement obligataire américain 2 ans",
+      "date": "2026-12-22",
+      "value": 4.85,
+      "value_unit": "%",
+      "previous_value": 4.86,
+      "change": -0.010000000000000675,
+      "change_unit": "points de pourcentage",
+      "change_text": "-0.01 points de pourcentage",
+      "status": "Vérifié",
+      "source": {
+        "name": "FRED",
+        "url": "https://fred.stlouisfed.org/series/DGS2"
+      }
+    },
+    {
+      "id": "DGS10",
+      "label": "Rendement obligataire américain 10 ans",
+      "date": "2026-12-22",
+      "value": 5.02,
+      "value_unit": "%",
+      "previous_value": 5.02,
+      "change": 0.0,
+      "change_unit": "points de pourcentage",
+      "change_text": "+0.00 points de pourcentage",
+      "status": "Vérifié",
+      "source": {
+        "name": "FRED",
+        "url": "https://fred.stlouisfed.org/series/DGS10"
+      }
+    },
+    {
+      "id": "DGS30",
+      "label": "Rendement obligataire américain 30 ans",
+      "date": "2026-12-22",
+      "value": 5.41,
+      "value_unit": "%",
+      "previous_value": 5.41,
+      "change": 0.0,
+      "change_unit": "points de pourcentage",
+      "change_text": "+0.00 points de pourcentage",
+      "status": "Vérifié",
+      "source": {
+        "name": "FRED",
+        "url": "https://fred.stlouisfed.org/series/DGS30"
+      }
+    },
+    {
+      "id": "DFF",
+      "label": "Taux des fonds fédéraux effectif",
+      "date": "2026-12-22",
+      "value": 4.14,
+      "value_unit": "%",
+      "previous_value": 4.14,
+      "change": 0.0,
+      "change_unit": "points de pourcentage",
+      "change_text": "+0.00 points de pourcentage",
+      "status": "Vérifié",
+      "source": {
+        "name": "FRED",
+        "url": "https://fred.stlouisfed.org/series/DFF"
+      }
+    },
+    {
+      "id": "UNRATE",
+      "label": "Taux de chômage américain",
+      "date": "2026-11-01",
+      "value": 4.0,
+      "value_unit": "%",
+      "previous_value": 4.1,
+      "change": -0.09999999999999964,
+      "change_unit": "points de pourcentage",
+      "change_text": "-0.10 points de pourcentage",
+      "status": "Vérifié",
+      "source": {
+        "name": "FRED",
+        "url": "https://fred.stlouisfed.org/series/UNRATE"
+      }
+    },
+    {
+      "id": "CPIAUCSL",
+      "label": "IPC américain",
+      "date": "2026-11-01",
+      "value": 337.196,
+      "value_unit": "",
+      "previous_value": 337.476,
+      "change": -0.08296886297098838,
+      "change_unit": "%",
+      "change_text": "-0.08 %",
+      "status": "Vérifié",
+      "source": {
+        "name": "FRED",
+        "url": "https://fred.stlouisfed.org/series/CPIAUCSL"
+      }
+    }
+  ],
+  "watchlist": [
+    {
+      "symbol": "SPY",
+      "name": "iShares Core S&P 500 ETF",
+      "category": "Actions américaines larges",
+      "why": "Exposition large au S&P 500 à comparer en frais, liquidité et suivi de l’indice.",
+      "fees": null,
+      "liquidity": null,
+      "risks": "Risque actions américain et concentration sectorielle.",
+      "url": "https://www.ishares.com/us/products/239726/ishares-core-sp-500-etf"
+    },
+    {
+      "symbol": "VEA",
+      "name": "Vanguard FTSE Developed Markets ETF",
+      "category": "Actions developed hors États-Unis",
+      "why": "Diversification vers les marchés developed hors États-Unis.",
+      "fees": null,
+      "liquidity": null,
+      "risks": "Risque de change, risque géopolitique et exposition européenne.",
+      "url": "https://investor.vanguard.com/investment-products/etfs/profile/vea"
+    },
+    {
+      "symbol": "BND",
+      "name": "Vanguard Total Bond Market ETF",
+      "category": "Obligations américaines investment grade",
+      "why": "Exposition obligataire large à comparer en duration, frais et liquidité.",
+      "fees": null,
+      "liquidity": null,
+      "risks": "Risque de taux, de crédit et de change pour un investisseur non américain.",
+      "url": "https://investor.vanguard.com/investment-products/etfs/profile/bnd"
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "Scénario favorable",
+      "conditions": "Les taux baissent ou restent stables et l’inflation se modère."
+    },
+    {
+      "name": "Scénario neutre",
+      "conditions": "La croissance ralentit sans récession et les banques centrales restent prudentes."
+    },
+    {
+      "name": "Scénario défavorable",
+      "conditions": "L’inflation reste élevée ou la récession se confirme."
+    }
+  ],
+  "risks": [
+    "Inflation persistante.",
+    "Hausse des taux.",
+    "Récession.",
+    "Risque de change.",
+    "Manque de liquidité.",
+    "Concentration sectorielle.",
+    "Frais de gestion."
+  ],
+  "keywords": [
+    {
+      "term": "Volatilité",
+      "definition": "Amplitude des variations des prix ; elle mesure le risque de marché."
+    },
+    {
+      "term": "Liquidité",
+      "definition": "Facilité à acheter ou vendre un actif sans fortement influencer son prix."
+    },
+    {
+      "term": "Spread bid-ask",
+      "definition": "Écart entre le prix d’achat et le prix de vente affiché."
+    },
+    {
+      "term": "Dividendes",
+      "definition": "Sommes distribuées aux actionnaires par une entreprise."
+    }
+  ],
+  "sources": [
+    {
+      "name": "FRED",
+      "url": "https://fred.stlouisfed.org/series/SP500"
+    },
+    {
+      "name": "FRED",
+      "url": "https://fred.stlouisfed.org/series/NASDAQCOM"
+    },
+    {
+      "name": "FRED",
+      "url": "https://fred.stlouisfed.org/series/DGS2"
+    },
+    {
+      "name": "FRED",
+      "url": "https://fred.stlouisfed.org/series/DGS10"
+    },
+    {
+      "name": "FRED",
+      "url": "https://fred.stlouisfed.org/series/DGS30"
+    },
+    {
+      "name": "FRED",
+      "url": "https://fred.stlouisfed.org/series/DFF"
+    },
+    {
+      "name": "FRED",
+      "url": "https://fred.stlouisfed.org/series/UNRATE"
+    },
+    {
+      "name": "FRED",
+      "url": "https://fred.stlouisfed.org/series/CPIAUCSL"
+    },
+    {
+      "name": "Calendrier FOMC",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    },
+    {
+      "name": "Calendrier des réunions de la BCE",
+      "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+    },
+    {
+      "name": "Calendrier des publications BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.htm"
+    },
+    {
+      "name": "Jours fériés et horaires NYSE",
+      "url": "https://www.nyse.com/markets/hours-calendars"
+    },
+    {
+      "name": "iShares Core S&P 500 ETF",
+      "url": "https://www.ishares.com/us/products/239726/ishares-core-sp-500-etf"
+    },
+    {
+      "name": "Vanguard FTSE Developed Markets ETF",
+      "url": "https://investor.vanguard.com/investment-products/etfs/profile/vea"
+    },
+    {
+      "name": "Vanguard Total Bond Market ETF",
+      "url": "https://investor.vanguard.com/investment-products/etfs/profile/bnd"
+    }
+  ],
+  "verification": [
+    "Les indicateurs proviennent de FRED et incluent la date de la dernière observation.",
+    "Les dates du calendrier non confirmées sont marquées « À confirmer ».",
+    "Les frais et la liquidité des ETF ne sont pas inventés ; ils restent « Non vérifié ».",
+    "Le rapport est informatif et ne constitue pas un conseil financier personnalisé."
+  ],
+  "markdown": "# Rapport Morningstar — Quotidien\n\nDate de mise à jour : 2026-12-24T07:30:37.259546+00:00\n\n## A. Résumé exécutif\n\n- Tendance des indices : haussière avec un niveau de confiance moyen.\n- 8 indicateur(s) vérifié(s) sur 8.\n- Rendement à 10 ans : 5.02 % le 2026-12-22.\n- Calendrier : 4 événement(s) à confirmer.\n- ETF : liste de surveillance ; frais et liquidité restent non vérifiés.\n\n## B. Tendance des marchés\n\n- Tendance : Haussière\n- Confiance : moyen\n- S&P 500 : +0.82 % depuis la précédente observation.\n- Nasdaq Composite : +1.14 % depuis la précédente observation.\n\n## C. Calendrier boursier\n\n| Date | Événement | Impact potentiel | Heure et fuseau | Source | Statut |\n|---|---|---|---|---|---|\n| Non vérifié | Réunion du FOMC | Taux directeurs et volatilité des marchés. | Non vérifié | [Calendrier FOMC](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm) | À confirmer |\n| Non vérifié | Publication du CPI américain | Inflation, taux et anticipations de politique monétaire. | Non vérifié | [Calendrier des publications BLS](https://www.bls.gov/schedule/news_release/bls.htm) | À confirmer |\n| Non vérifié | Réunion de la BCE | Taux de la zone euro et marchés européens. | Non vérifié | [Calendrier des réunions de la BCE](https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html) | À confirmer |\n| Non vérifié | Saison des résultats d’entreprises | Volatilité sectorielle et performance des indices. | Non vérifié | [Filings SEC EDGAR](https://www.sec.gov/edgar/search/) | À confirmer |\n\n## D. Principaux indicateurs\n\n| Indicateur | Dernière valeur vérifiée | Date | Variation | Interprétation simple | Source |\n|---|---|---|---|---|---|\n| S&P 500 | 7378.44 | 2026-12-23 | +0.82 % | +0.82 % depuis la précédente observation. | [FRED](https://fred.stlouisfed.org/series/SP500) |\n| Nasdaq Composite | 25028.96 | 2026-12-23 | +1.14 % | +1.14 % depuis la précédente observation. | [FRED](https://fred.stlouisfed.org/series/NASDAQCOM) |\n| Rendement obligataire américain 2 ans | 4.85 % | 2026-12-22 | -0.01 points de pourcentage | -0.01 points de pourcentage depuis la précédente observation. | [FRED](https://fred.stlouisfed.org/series/DGS2) |\n| Rendement obligataire américain 10 ans | 5.02 % | 2026-12-22 | +0.00 points de pourcentage | +0.00 points de pourcentage depuis la précédente observation. | [FRED](https://fred.stlouisfed.org/series/DGS10) |\n| Rendement obligataire américain 30 ans | 5.41 % | 2026-12-22 | +0.00 points de pourcentage | +0.00 points de pourcentage depuis la précédente observation. | [FRED](https://fred.stlouisfed.org/series/DGS30) |\n| Taux des fonds fédéraux effectif | 4.14 % | 2026-12-22 | +0.00 points de pourcentage | +0.00 points de pourcentage depuis la précédente observation. | [FRED](https://fred.stlouisfed.org/series/DFF) |\n| Taux de chômage américain | 4.0 % | 2026-11-01 | -0.10 points de pourcentage | -0.10 points de pourcentage depuis la précédente observation. | [FRED](https://fred.stlouisfed.org/series/UNRATE) |\n| IPC américain | 337.196 | 2026-11-01 | -0.08 % | -0.08 % depuis la précédente observation. | [FRED](https://fred.stlouisfed.org/series/CPIAUCSL) |\n\n## E. ETF et placements à étudier\n\n| ETF ou catégorie | Pourquoi l’étudier | Frais | Liquidité | Principaux risques | Source |\n|---|---|---|---|---|---|\n| SPY — Actions américaines larges | Exposition large au S&P 500 à comparer en frais, liquidité et suivi de l’indice. | Non vérifié | Non vérifié | Risque actions américain et concentration sectorielle. | [iShares Core S&P 500 ETF](https://www.ishares.com/us/products/239726/ishares-core-sp-500-etf) |\n| VEA — Actions developed hors États-Unis | Diversification vers les marchés developed hors États-Unis. | Non vérifié | Non vérifié | Risque de change, risque géopolitique et exposition européenne. | [Vanguard FTSE Developed Markets ETF](https://investor.vanguard.com/investment-products/etfs/profile/vea) |\n| BND — Obligations américaines investment grade | Exposition obligataire large à comparer en duration, frais et liquidité. | Non vérifié | Non vérifié | Risque de taux, de crédit et de change pour un investisseur non américain. | [Vanguard Total Bond Market ETF](https://investor.vanguard.com/investment-products/etfs/profile/bnd) |\n\n## F. Scénarios et risques\n\n- **Scénario favorable** : Les taux baissent ou restent stables et l’inflation se modère.\n- **Scénario neutre** : La croissance ralentit sans récession et les banques centrales restent prudentes.\n- **Scénario défavorable** : L’inflation reste élevée ou la récession se confirme.\n\n- Inflation persistante.\n- Hausse des taux.\n- Récession.\n- Risque de change.\n- Manque de liquidité.\n- Concentration sectorielle.\n- Frais de gestion.\n\n## G. Mots-clés de la période\n\n- **Volatilité** : Amplitude des variations des prix ; elle mesure le risque de marché.\n- **Liquidité** : Facilité à acheter ou vendre un actif sans fortement influencer son prix.\n- **Spread bid-ask** : Écart entre le prix d’achat et le prix de vente affiché.\n- **Dividendes** : Sommes distribuées aux actionnaires par une entreprise.\n\n## Sources\n\n- [FRED](https://fred.stlouisfed.org/series/SP500)\n- [FRED](https://fred.stlouisfed.org/series/NASDAQCOM)\n- [FRED](https://fred.stlouisfed.org/series/DGS2)\n- [FRED](https://fred.stlouisfed.org/series/DGS10)\n- [FRED](https://fred.stlouisfed.org/series/DGS30)\n- [FRED](https://fred.stlouisfed.org/series/DFF)\n- [FRED](https://fred.stlouisfed.org/series/UNRATE)\n- [FRED](https://fred.stlouisfed.org/series/CPIAUCSL)\n- [Calendrier FOMC](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm)\n- [Calendrier des réunions de la BCE](https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html)\n- [Calendrier des publications BLS](https://www.bls.gov/schedule/news_release/bls.htm)\n- [Jours fériés et horaires NYSE](https://www.nyse.com/markets/hours-calendars)\n- [iShares Core S&P 500 ETF](https://www.ishares.com/us/products/239726/ishares-core-sp-500-etf)\n- [Vanguard FTSE Developed Markets ETF](https://investor.vanguard.com/investment-products/etfs/profile/vea)\n- [Vanguard Total Bond Market ETF](https://investor.vanguard.com/investment-products/etfs/profile/bnd)\n\n## Vérification et limites\n\n- Les indicateurs proviennent de FRED et incluent la date de la dernière observation.\n- Les dates du calendrier non confirmées sont marquées « À confirmer ».\n- Les frais et la liquidité des ETF ne sont pas inventés ; ils restent « Non vérifié ».\n- Le rapport est informatif et ne constitue pas un conseil financier personnalisé.\n\nCes informations sont fournies à titre général et ne constituent pas un conseil financier personnalisé. Vérifie les données importantes auprès des sources officielles avant toute décision.\n"
+}

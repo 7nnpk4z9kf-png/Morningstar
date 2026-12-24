@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "SPY",
+    "name": "iShares Core S&P 500 ETF",
+    "category": "Actions américaines larges",
+    "why": "Exposition large au S&P 500 à comparer en frais, liquidité et suivi de l’indice.",
+    "fees": null,
+    "liquidity": null,
+    "risks": "Risque actions américain et concentration sectorielle.",
+    "url": "https://www.ishares.com/us/products/239726/ishares-core-sp-500-etf"
+  },
+  {
+    "symbol": "VEA",
+    "name": "Vanguard FTSE Developed Markets ETF",
+    "category": "Actions developed hors États-Unis",
+    "why": "Diversification vers les marchés developed hors États-Unis.",
+    "fees": null,
+    "liquidity": null,
+    "risks": "Risque de change, risque géopolitique et exposition européenne.",
+    "url": "https://investor.vanguard.com/investment-products/etfs/profile/vea"
+  },
+  {
+    "symbol": "BND",
+    "name": "Vanguard Total Bond Market ETF",
+    "category": "Obligations américaines investment grade",
+    "why": "Exposition obligataire large à comparer en duration, frais et liquidité.",
+    "fees": null,
+    "liquidity": null,
+    "risks": "Risque de taux, de crédit et de change pour un investisseur non américain.",
+    "url": "https://investor.vanguard.com/investment-products/etfs/profile/bnd"
+  }
+]
