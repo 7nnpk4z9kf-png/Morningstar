@@ -100,13 +100,15 @@ def generate_report(
     calendar_path: Path | None = None,
     watchlist_path: Path | None = None,
     keywords_path: Path | None = None,
+    indicators: list[dict] | None = None,
 ) -> dict:
     if frequency not in FREQUENCIES:
         raise ValueError(f"Fréquence invalide : {frequency}")
     generated_at = now or datetime.now(timezone.utc)
     if generated_at.tzinfo is None:
         generated_at = generated_at.replace(tzinfo=timezone.utc)
-    indicators = collect_indicators(fetcher=fetcher)
+    if indicators is None:
+        indicators = collect_indicators(fetcher=fetcher)
     calendar = load_json(calendar_path or ROOT / "data" / "calendar.json")
     watchlist = load_json(watchlist_path or ROOT / "data" / "watchlist.json")
     keywords = load_json(keywords_path or ROOT / "data" / "keywords.json")

@@ -60,12 +60,22 @@ python3 -m unittest discover -s tests -t . -v
 - Pour ajouter une date vérifiée, renseigne `date`, `time_zone` et `status: "Vérifié"` dans `data/calendar.json` après contrôle de la source officielle.
 - Les champs `fees` et `liquidity` de `data/watchlist.json` restent `null` tant qu’ils ne sont pas vérifiés ; l’API affiche alors `Non vérifié`.
 
+## Page web statique
+
+La version GitHub Pages se trouve dans `docs/`.
+
+```bash
+python3 scripts/build_site.py
+```
+
 ## Structure
 
 ```text
 morningstar_local/   Application, API et génération des rapports
 data/                Calendrier, ETF et glossaire
-static/              Tableau de bord HTML
+static/              Tableau de bord HTML local
+docs/                Page web statique et rapports JSON
+scripts/             Génération des rapports statiques
 tests/               Tests unitaires et tests de l’API
 ```
 

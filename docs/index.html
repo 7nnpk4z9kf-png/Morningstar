@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Morningstar — Rapports de marchés</title>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 2rem; color: #172033; background: #f7f8fb; }
+    main { max-width: 1100px; margin: auto; }
+    section { background: white; padding: 1.5rem; border-radius: 12px; box-shadow: 0 2px 10px #0001; }
+    label, select, button { font-size: 1rem; }
+    button { margin-left: .5rem; padding: .5rem 1rem; cursor: pointer; }
+    pre { white-space: pre-wrap; line-height: 1.5; background: #f0f2f7; padding: 1rem; border-radius: 8px; }
+    .note { color: #526079; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Morningstar — Rapports de marchés</h1>
+  <section>
+    <p class="note">Page web statique gratuite. Les données sont figées à la date indiquée dans chaque rapport.</p>
+    <label for="frequency">Fréquence du rapport</label>
+    <select id="frequency"></select>
+    <button id="generate" type="button">Afficher le rapport</button>
+    <p id="status"></p>
+    <p id="updated" class="note"></p>
+    <pre id="report">Chargement…</pre>
+  </section>
+  <p class="note">Information générale uniquement. Les sources et les limites de vérification sont incluses dans chaque rapport.</p>
+</main>
+<script>
+  const frequency = document.getElementById('frequency');
+  const status = document.getElementById('status');
+  const updated = document.getElementById('updated');
+  const report = document.getElementById('report');
+
+  async function loadReport(selectedFrequency) {
+    status.textContent = 'Chargement du rapport…';
+    try {
+      const response = await fetch(`reports/${selectedFrequency}.json`);
+      const data = await response.json();
+      if (!response.ok) throw new Error(data.error || 'Rapport indisponible');
+      report.textContent = data.markdown;
+      updated.textContent = `Données figées au ${data.generated_at}.`;
+      status.textContent = `Rapport ${data.frequency_label} affiché.`;
+    } catch (error) {
+      status.textContent = error.message;
+    }
+  }
+
+  async function initialize() {
+    const response = await fetch('reports/index.json');
+    const reports = await response.json();
+    for (const item of reports) {
+      const option = document.createElement('option');
+      option.value = item.frequency;
+      option.textContent = `${item.label} — ${item.generated_at}`;
+      frequency.appendChild(option);
+    }
+    frequency.value = 'weekly';
+    await loadReport('weekly');
+  }
+
+  document.getElementById('generate').addEventListener('click', () => loadReport(frequency.value));
+  frequency.addEventListener('change', () => loadReport(frequency.value));
+  initialize().catch(error => {
+    status.textContent = error.message;
+    report.textContent = 'Les rapports statiques sont indisponibles.';
+  });
+</script>
+</body>
+</html>

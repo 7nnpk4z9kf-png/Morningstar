@@ -1,0 +1,32 @@
+[
+  {
+    "frequency": "daily",
+    "label": "Quotidien",
+    "generated_at": "2026-12-24T07:30:37.259546+00:00",
+    "file": "reports/daily.json"
+  },
+  {
+    "frequency": "weekly",
+    "label": "Hebdomadaire",
+    "generated_at": "2026-12-24T07:30:37.260892+00:00",
+    "file": "reports/weekly.json"
+  },
+  {
+    "frequency": "monthly",
+    "label": "Mensuel",
+    "generated_at": "2026-12-24T07:30:37.261418+00:00",
+    "file": "reports/monthly.json"
+  },
+  {
+    "frequency": "quarterly",
+    "label": "Trimestriel",
+    "generated_at": "2026-12-24T07:30:37.261912+00:00",
+    "file": "reports/quarterly.json"
+  },
+  {
+    "frequency": "yearly",
+    "label": "Annuel",
+    "generated_at": "2026-12-24T07:30:37.262424+00:00",
+    "file": "reports/yearly.json"
+  }
+]
