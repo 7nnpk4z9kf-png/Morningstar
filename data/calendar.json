@@ -1,0 +1,58 @@
+{
+  "sources": [
+    {
+      "name": "Calendrier FOMC",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    },
+    {
+      "name": "Calendrier des réunions de la BCE",
+      "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+    },
+    {
+      "name": "Calendrier des publications BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.htm"
+    },
+    {
+      "name": "Jours fériés et horaires NYSE",
+      "url": "https://www.nyse.com/markets/hours-calendars"
+    }
+  ],
+  "events": [
+    {
+      "name": "Réunion du FOMC",
+      "date": null,
+      "time_zone": null,
+      "impact": "Taux directeurs et volatilité des marchés.",
+      "status": "À confirmer",
+      "source_name": "Calendrier FOMC",
+      "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    },
+    {
+      "name": "Publication du CPI américain",
+      "date": null,
+      "time_zone": null,
+      "impact": "Inflation, taux et anticipations de politique monétaire.",
+      "status": "À confirmer",
+      "source_name": "Calendrier des publications BLS",
+      "source_url": "https://www.bls.gov/schedule/news_release/bls.htm"
+    },
+    {
+      "name": "Réunion de la BCE",
+      "date": null,
+      "time_zone": null,
+      "impact": "Taux de la zone euro et marchés européens.",
+      "status": "À confirmer",
+      "source_name": "Calendrier des réunions de la BCE",
+      "source_url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+    },
+    {
+      "name": "Saison des résultats d’entreprises",
+      "date": null,
+      "time_zone": null,
+      "impact": "Volatilité sectorielle et performance des indices.",
+      "status": "À confirmer",
+      "source_name": "Filings SEC EDGAR",
+      "source_url": "https://www.sec.gov/edgar/search/"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+[
+  {"term": "Inflation / CPI", "definition": "Hausse générale des prix ; le CPI mesure la variation de paniers de consommation."},
+  {"term": "Taux directeurs", "definition": "Taux fixés par les banques centrales pour orienter le coût du crédit."},
+  {"term": "Banques centrales", "definition": "Institutions qui pilotent la monnaie et les taux, comme la Fed ou la BCE."},
+  {"term": "Rendements obligataires", "definition": "Rendement annuel implicite d’une obligation ; il évolue avec les prix et les taux."},
+  {"term": "Emploi / NFP", "definition": "Indicateurs de l’emploi ; les NFP mesurent les créations d’emplois américains hors agriculture."},
+  {"term": "PMI", "definition": "Indice d’activité industrielle ou de services fondé sur les achats des entreprises."},
+  {"term": "Récession", "definition": "Recul marqué et durable de l’activité économique."},
+  {"term": "Volatilité", "definition": "Amplitude des variations des prix ; elle mesure le risque de marché."},
+  {"term": "Flux d’ETF", "definition": "Montants entrants ou sortants dans les ETF sur une période."},
+  {"term": "Actifs sous gestion / AUM", "definition": "Valeur totale des actifs gérés par un fonds."},
+  {"term": "Frais de gestion / expense ratio", "definition": "Frais annualisés prélevés par le fonds, exprimés en pourcentage."},
+  {"term": "Tracking difference", "definition": "Écart de performance entre un ETF et son indice de référence."},
+  {"term": "Liquidité", "definition": "Facilité à acheter ou vendre un actif sans fortement influencer son prix."},
+  {"term": "Spread bid-ask", "definition": "Écart entre le prix d’achat et le prix de vente affiché."},
+  {"term": "Rééquilibrage d’indice", "definition": "Ajustement des composantes d’un indice qui peut modifier les flux."},
+  {"term": "Expiration de dérivés", "definition": "Date d’échéance de contrats à terme ou d’options."},
+  {"term": "Saison des résultats", "definition": "Période de publication des résultats trimestriels des entreprises."},
+  {"term": "Dividendes", "definition": "Sommes distribuées aux actionnaires par une entreprise."},
+  {"term": "Risque de change", "definition": "Risque lié aux variations des devises sur un placement international."}
+]
